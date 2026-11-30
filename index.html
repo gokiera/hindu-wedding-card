@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Shubh Vivah — Wedding Invitation</title>
+  <meta name="description" content="You are warmly invited to our wedding celebrations." />
+  <meta name="theme-color" content="#7A3B32" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪔</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,500&family=Great+Vibes&family=Mulish:wght@400;600;700&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/theme.css" />
+  <link rel="stylesheet" href="./css/base.css" />
+  <link rel="stylesheet" href="./css/scenes.css" />
+</head>
+<body>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <button class="music-toggle" type="button" aria-pressed="false" aria-label="Play music">
+    <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <span class="music-label">Music</span>
+  </button>
+
+  <main id="card">
+    <section class="scene" id="scene-00-opening" aria-label="Shree Ganeshaya Namah"></section>
+    <section class="scene" id="scene-01-envelope" aria-label="Envelope"></section>
+    <section class="scene" id="scene-02-card-open" aria-label="The card opens"></section>
+    <section class="scene" id="scene-03-invitation-message" aria-label="Invitation"></section>
+    <section class="scene" id="scene-04-families" aria-label="Families and Roka / Tilak"></section>
+    <section class="scene" id="scene-05-haldi" aria-label="Haldi"></section>
+    <section class="scene" id="scene-06-mehendi" aria-label="Mehendi"></section>
+    <section class="scene" id="scene-07-sangeet" aria-label="Sangeet"></section>
+    <section class="scene" id="scene-08-baraat" aria-label="Ghodi and Baraat"></section>
+    <section class="scene" id="scene-09-mandap-saat-phere" aria-label="Mandap and Saat Phere"></section>
+    <section class="scene" id="scene-10-vidaai" aria-label="Vidaai"></section>
+    <section class="scene" id="scene-11-reception" aria-label="Reception"></section>
+    <section class="scene" id="scene-12-events-timeline" aria-label="Events timeline"></section>
+    <section class="scene" id="scene-13-rsvp-footer" aria-label="RSVP"></section>
+  </main>
+
+  <audio id="bg-music" loop preload="auto"></audio>
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

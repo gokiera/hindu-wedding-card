@@ -1,0 +1,23 @@
+/* Theme — change colours and fonts here. */
+:root {
+  --bg: #F6EFE4;          /* warm ivory */
+  --text: #5B4032;        /* cocoa brown */
+  --accent: #B76E4E;      /* terracotta */
+  --highlight: #D8A24A;   /* muted saffron */
+  --tint: #8FA596;        /* sage */
+  --deep: #7A3B32;        /* dusty maroon */
+  --gold: #B8924A;        /* antique gold */
+
+  --bg-deep: #EFE3D1;
+  --haldi: #E8A93A;
+  --mehendi: #6B4A2B;
+  --gold-grad: linear-gradient(135deg, #C9A45C 0%, #B8924A 40%, #E2C887 55%, #B8924A 70%, #9C7A3A 100%);
+
+  --font-display: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+  --font-script: 'Great Vibes', 'Cormorant Garamond', cursive;
+  --font-body: 'Mulish', 'Segoe UI', system-ui, sans-serif;
+  --font-deva: 'Tiro Devanagari Hindi', 'Noto Serif Devanagari', serif;
+
+  --radius: 18px;
+  --shadow: 0 24px 60px -20px rgba(91, 64, 50, 0.35);
+}
